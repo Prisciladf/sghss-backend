@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+.dev.db
+*.sqlite3
+venv/
+.DS_Store
+.idea/
+.vscode/
+instance/
+*.egg-info/
